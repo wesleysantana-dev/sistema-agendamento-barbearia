@@ -10,6 +10,7 @@ import psycopg
 from dotenv import load_dotenv
 from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator
@@ -541,6 +542,9 @@ def admin_salvar_whatsapp(body: WhatsappIn):
 
 
 if STATIC_DIR.exists():
+    @app.get("/agendar", include_in_schema=False)
+    def pagina_agendar():
+        return FileResponse(STATIC_DIR / "agendar.html")
     app.mount("/", StaticFiles(directory=STATIC_DIR, html=True), name="site")
 else:
     @app.get("/", include_in_schema=False)
