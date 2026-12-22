@@ -104,8 +104,9 @@ Configure no `.env` antes de subir o sistema:
 │   ├── db.py            # Conexão, schema e seed do PostgreSQL
 │   ├── seguranca.py     # Autenticação e controle de acesso do painel
 │   └── limites.py       # Rate limiting em memória
-├── static/
-│   ├── index.html       # Estrutura base da página (conteúdo renderizado pelo script.js)
+├── frontend/
+│   ├── index.html       # Landing page da barbearia (/)
+│   ├── agendar.html     # Tela de agendamento (/agendar)
 │   ├── style.css        # Estilização da aplicação
 │   └── script.js        # Consumo da API e interface (agenda dinâmica e painel do barbeiro)
 ├── tests/
