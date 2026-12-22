@@ -67,9 +67,6 @@ docker compose up -d --build
 - **Agendamento:** `http://localhost:8001/agendar`
 - **Docs da API (Swagger):** `http://localhost:8001/docs`
 
-- **Site:** `http://localhost:8001`
-- **Docs da API (Swagger):** `http://localhost:8001/docs`
-
 ---
 
 ## Testes
