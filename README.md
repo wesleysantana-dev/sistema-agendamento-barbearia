@@ -3,7 +3,7 @@
 Sistema de agendamento online e painel administrativo desenvolvido para a **LV Barbearia**, com API em **FastAPI**, banco **PostgreSQL**, containers **Docker** e hospedado na **Oracle Cloud**.
 
 - **Landing page (no ar):** https://lvbarbearia.duckdns.org
-- **Agendamento:** https://lvbarbearia.duckdns.org/agendar *(ambiente em produção — evite confirmar reservas reais de teste)*
+- **Agendamento:** https://lvbarbearia.duckdns.org/agendar
 - **Documentação da API (Swagger):** https://lvbarbearia.duckdns.org/docs
 
 ---
