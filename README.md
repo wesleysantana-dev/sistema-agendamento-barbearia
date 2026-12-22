@@ -8,6 +8,12 @@ Sistema de agendamento online e painel administrativo desenvolvido para a **LV B
 
 ---
 
+### Landing page (página inicial)
+
+Página inicial apresentando a barbearia, serviços, horário de funcionamento, endereço com mapa, espaço da LV Store e botão direto para o agendamento em `/agendar`.
+
+<img width="260" alt="landingpage" src="https://github.com/user-attachments/assets/b3857761-dd58-4853-8cce-0c3997b576fa" />
+
 ## Telas do sistema
 
 ### Catálogo de serviços e agendamento online
