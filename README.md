@@ -35,6 +35,7 @@ Resumo do agendamento gravado no banco de dados com geração automática de lin
 ### Painel administrativo do barbeiro
 Área restrita por senha onde o barbeiro controla toda a operação da loja:
 - **Gestão de serviços:** cadastro, edição de nome, valor e duração (de 30 min a 4h), exclusão e opção de ocultar serviços temporariamente (`Visível no site`) sem perder o histórico.
+- **Intervalo de almoço configurável:** ajuste dinâmico do horário de pausa direto pelo painel, bloqueando automaticamente esses horários na tela `/agendar` sem alterar o código.
 - **Grade semanal flexível:** ativação individual de segunda a domingo com horários de abertura e fechamento personalizados para cada dia.
 - **Datas especiais:** bloqueio de folgas/feriados (`Fechar este dia`) ou abertura em dias extras (`Abrir neste dia`), impedindo o fechamento de datas que já possuem clientes agendados (`HTTP 409`).
 - **Controle da agenda:** visualização cronológica das reservas por data com dados do cliente, serviço, valor total e cancelamento individual.
