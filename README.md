@@ -41,7 +41,7 @@ Resumo do agendamento gravado no banco de dados com geração automática de lin
 - **Controle da agenda:** visualização cronológica das reservas por data com dados do cliente, serviço, valor total e cancelamento individual.
 
 <img width="220" alt="image" src="https://github.com/user-attachments/assets/5b04fb30-3b13-4910-826b-8db7fb8d5579" />
-<img width="220" alt="image" src="https://github.com/user-attachments/assets/960af5f4-82e6-4267-9478-296ff45daab0" />
+<img width="220" alt="image" src="https://github.com/user-attachments/assets/1e18e2d0-34ce-4f57-8d0f-174474368aa5" />
 <img width="220" alt="image" src="https://github.com/user-attachments/assets/c5017d63-378b-44b4-8691-51d78c462d53" />
 
 ---
