@@ -45,14 +45,13 @@ Resumo do agendamento gravado no banco de dados com geração automática de lin
 
 ---
 
-## O que tem no projeto
+## Diferenciais técnicos
 
-- Agendamento de múltiplos serviços com cálculo automático de duração e valor total.
-- Prevenção de conflito de horários direto no banco via constraint `EXCLUDE` (`btree_gist`).
-- Preservação do preço histórico em cada agendamento.
-- Painel administrativo com login para gerenciar serviços, horários da semana, datas especiais e agenda (a API também expõe endpoints de bloqueios e configuração de WhatsApp).
-- Link de confirmação automático via WhatsApp (`wa.me`) ao finalizar a reserva.
-- Hospedagem em VPS Linux (Ubuntu) na Oracle Cloud com Docker Compose, reinício automático dos containers e HTTPS.
+- **Prevenção de conflito no banco:** constraint `EXCLUDE` (`btree_gist`) no PostgreSQL impede dois agendamentos sobrepostos mesmo em requisições simultâneas.
+- **Regras dinâmicas sem hardcode:** expediente semanal, intervalo de almoço e datas especiais salvos no banco, preservando o preço histórico em cada reserva.
+- **Segurança e controle de abuso:** autenticação no painel administrativo (`seguranca.py`) e *rate limiting* em memória (`limites.py`).
+- **Testes automatizados:** suíte com `pytest` cobrindo regras de horários, autenticação, *rate limit* e integração com banco isolado.
+- **Deploy em produção:** containers Docker Compose em VPS Linux na Oracle Cloud com reinício automático e HTTPS
 
 ---
 
